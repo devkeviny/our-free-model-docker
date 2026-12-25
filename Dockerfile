@@ -7,7 +7,7 @@ LABEL description="Private, maintainable Docker deployment of Our Free Model (Eb
 # Build arguments for dynamic upstream cloning and pinning
 ARG UPSTREAM_REPO=https://github.com/Ebony-Vinyl/dsh-our-free-model.git
 ARG UPSTREAM_REF=main
-ARG CACHEBUST=1
+ARG CACHEBUST=20261225
 
 ENV NODE_ENV=production \
     PORT=18900 \
